@@ -1,6 +1,6 @@
 # De-Novo-Molecular-Generation-with-Graph-Neural-Networks-on-MOSES
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Babakmamnoon/De-Novo-Molecular-Generation-with-Graph-Neural-Networks-on-MOSES/blob/main/De_Novo_Molecular_Generation.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Babakmamnoon/De-Novo-Molecular-Generation/blob/main/De_Novo_Molecular_Generation.ipynb)
 
 ## Overview
 
